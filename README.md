@@ -12,6 +12,7 @@ This repository contains my attempted  leetcode soutions as a hobby
 | ------- |
 | [0151-reverse-words-in-a-string](https://github.com/shaun-saisi/LeetCodeSolutions/tree/master/0151-reverse-words-in-a-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/shaun-saisi/LeetCodeSolutions/tree/master/0345-reverse-vowels-of-a-string) |
+| [0443-string-compression](https://github.com/shaun-saisi/LeetCodeSolutions/tree/master/0443-string-compression) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/shaun-saisi/LeetCodeSolutions/tree/master/1071-greatest-common-divisor-of-strings) |
 ## Euclidean Algorithm
 |  |
@@ -38,6 +39,7 @@ This repository contains my attempted  leetcode soutions as a hobby
 | ------- |
 | [0151-reverse-words-in-a-string](https://github.com/shaun-saisi/LeetCodeSolutions/tree/master/0151-reverse-words-in-a-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/shaun-saisi/LeetCodeSolutions/tree/master/0345-reverse-vowels-of-a-string) |
+| [0443-string-compression](https://github.com/shaun-saisi/LeetCodeSolutions/tree/master/0443-string-compression) |
 ## Prefix Sum
 |  |
 | ------- |
