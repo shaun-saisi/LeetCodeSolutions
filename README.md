@@ -26,6 +26,7 @@ This repository contains my attempted  leetcode soutions as a hobby
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/shaun-saisi/LeetCodeSolutions/tree/master/0238-product-of-array-except-self) |
+| [0283-move-zeroes](https://github.com/shaun-saisi/LeetCodeSolutions/tree/master/0283-move-zeroes) |
 | [0334-increasing-triplet-subsequence](https://github.com/shaun-saisi/LeetCodeSolutions/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/shaun-saisi/LeetCodeSolutions/tree/master/0605-can-place-flowers) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/shaun-saisi/LeetCodeSolutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -38,6 +39,7 @@ This repository contains my attempted  leetcode soutions as a hobby
 |  |
 | ------- |
 | [0151-reverse-words-in-a-string](https://github.com/shaun-saisi/LeetCodeSolutions/tree/master/0151-reverse-words-in-a-string) |
+| [0283-move-zeroes](https://github.com/shaun-saisi/LeetCodeSolutions/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/shaun-saisi/LeetCodeSolutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0443-string-compression](https://github.com/shaun-saisi/LeetCodeSolutions/tree/master/0443-string-compression) |
 ## Prefix Sum
