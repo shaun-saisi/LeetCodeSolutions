@@ -12,6 +12,7 @@ This repository contains my attempted  leetcode soutions as a hobby
 | ------- |
 | [0151-reverse-words-in-a-string](https://github.com/shaun-saisi/LeetCodeSolutions/tree/master/0151-reverse-words-in-a-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/shaun-saisi/LeetCodeSolutions/tree/master/0345-reverse-vowels-of-a-string) |
+| [0392-is-subsequence](https://github.com/shaun-saisi/LeetCodeSolutions/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/shaun-saisi/LeetCodeSolutions/tree/master/0443-string-compression) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/shaun-saisi/LeetCodeSolutions/tree/master/1071-greatest-common-divisor-of-strings) |
 ## Euclidean Algorithm
@@ -41,6 +42,7 @@ This repository contains my attempted  leetcode soutions as a hobby
 | [0151-reverse-words-in-a-string](https://github.com/shaun-saisi/LeetCodeSolutions/tree/master/0151-reverse-words-in-a-string) |
 | [0283-move-zeroes](https://github.com/shaun-saisi/LeetCodeSolutions/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/shaun-saisi/LeetCodeSolutions/tree/master/0345-reverse-vowels-of-a-string) |
+| [0392-is-subsequence](https://github.com/shaun-saisi/LeetCodeSolutions/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/shaun-saisi/LeetCodeSolutions/tree/master/0443-string-compression) |
 ## Prefix Sum
 |  |
@@ -50,4 +52,8 @@ This repository contains my attempted  leetcode soutions as a hobby
 |  |
 | ------- |
 | [0334-increasing-triplet-subsequence](https://github.com/shaun-saisi/LeetCodeSolutions/tree/master/0334-increasing-triplet-subsequence) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0392-is-subsequence](https://github.com/shaun-saisi/LeetCodeSolutions/tree/master/0392-is-subsequence) |
 <!---LeetCode Topics End-->
